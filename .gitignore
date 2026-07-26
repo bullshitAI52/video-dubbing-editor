@@ -1,0 +1,29 @@
+# Local Python environments and caches
+venv_311/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Source media and generated work products
+input/
+output/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.vtt
+*.ass
+*.json
+
+# Temporary files and operating-system files
+temp_*
+.DS_Store
+
+# Local configuration and secrets
+.env
+.env.*

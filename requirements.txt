@@ -1,0 +1,19 @@
+# Audio/Video Processing
+moviepy
+pydub
+ffmpeg-python
+
+# ASR & Translation
+openai-whisper
+openai
+python-dotenv
+
+# TTS & Voice Cloning (Core libs)
+numpy
+scipy
+soundfile
+edge-tts
+
+# Optional/Advanced (usually require manual install or specific versions)
+# wav2lip-hq
+# librosa
